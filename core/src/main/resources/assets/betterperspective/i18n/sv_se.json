@@ -1,1 +1,27 @@
-{}
+{
+    "betterperspective": {
+        "settings": {
+            "name": "Bättre perspektiv",
+            "enabled": {
+                "name": "Aktivera"
+            },
+            "toggle": {
+                "name": "Växla"
+            },
+            "key": {
+                "name": "Tangent"
+            },
+            "thirdPersonMode": {
+                "name": "Tredjepersonsläge",
+                "description": "Tredjepersonsläget som väljs när BetterPerspective aktiveras.",
+                "entries": {
+                    "thirdPersonBack": "Tillbaka",
+                    "thirdPersonFront": "Fram"
+                }
+            },
+            "unlockCamera": {
+                "name": "Lås upp kameran"
+            }
+        }
+    }
+}
