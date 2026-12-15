@@ -20,7 +20,31 @@
                 }
             },
             "unlockCamera": {
-                "name": "Lås upp kameran"
+                "name": "Lås upp kameran",
+                "description": "Tillåter att kameran flyttas fritt medan BetterPerspective är aktivt. Detta rekommenderas inte att aktiveras på servrar som Hypixel eftersom det kan vara bannbart."
+            },
+            "resetToPreviousPerspective": {
+                "name": "Återställ perspektiv",
+                "description": "Om detta är aktiverat återställs det tidigare perspektivet när BetterPerspective inaktiveras. Annars ställs perspektivet in på förstaperson."
+            },
+            "skipFirstPerson": {
+                "name": "Hoppa över förstaperson",
+                "description": "Om detta är aktiverat hoppas förstapersonsvyn över när du trycker på F5. Annars inaktiveras BetterPerspective."
+            },
+            "lockPitchRange": {
+                "name": "Lås pitch-omfång",
+                "description": "Låser pitch-omfånget till 180 grader. Inaktiverar 360-graders pitch-omfånget."
+            },
+            "header": {
+                "behavior": {
+                    "name": "Beteende"
+                }
+            }
+        },
+        "permissions": {
+            "better-perspective-unlock-camera": {
+                "name": "Lås upp kamera",
+                "denied": "Inställningen \"Lås upp kamera\" har tvingats inaktiveras av servern."
             }
         }
     }
